@@ -55,3 +55,11 @@ python Gerador_TAGs_OCR-localizador_de_rua.py
 
 ## 🛡️ Governança & Segurança
 Arquivos de projetos e dados sensíveis de produção foram desvinculados deste repositório. Para reproduzir os testes, utilize arquivos DXF sintéticos de exemplo.
+
+---
+
+## 📁 Estrutura Organizada
+- `src/extrator_pdf_ocr.py` — Extração de endereços e coordenadas via OCR.
+- `src/extrator_pdf_manual.py` — Parser direto de ordens de serviço em PDF.
+- `src/gerador_tags_pipeline.py` — Pipeline principal de matching ponto-em-polígono sobre `.dxf`.
+- `src/gerador_tags_json.py` — Exportação estruturada em JSON para integração.

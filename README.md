@@ -5,8 +5,9 @@
 Motor em Python (modo *headless*, estritamente somente-leitura) que lê Ordens de Serviço em PDF via **PyMuPDF / PaddleOCR** e executa cruzamento geométrico analítico (ponto-em-polígono) sobre plantas vetoriais AutoCAD (`.dxf`) com **ezdxf**.
 
 ## 📊 Impacto Medido (Antes × Depois)
-- **Tempo de ciclo por documento:** **12–15 minutos → <3 segundos** (cronometragem comparativa em documentos de referência antes e depois da padronização).
-- **Economia mensal:** **~15 a 20 horas/mês** em demanda regular, eliminando erros manuais de classificação de setor.
+- **Processo manual (antes):** **12–15 min/documento** (volume médio de **70–90 docs/mês**).
+- **Processo padronizado (depois):** **<3 s de processamento** (~**15–20 s de ciclo total com conferência visual rápida**).
+- **Economia mensal (faixa típica):** **~15–20 horas/mês** (intervalo teórico de 14–22 h/mês conforme mix de documentos), eliminando erros manuais de classificação de setor.
 
 ## 📁 Estrutura Organizada
 - `src/extrator_pdf_ocr.py` — Extração de endereços e coordenadas via OCR.
